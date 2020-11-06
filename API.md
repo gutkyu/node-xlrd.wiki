@@ -2,7 +2,8 @@
 This description is based on python xlrd function's comments and document.  
 note : It is possible to use not yet announced api, but it  may be modified in future versions.
 
-### xlrd.open(file, options, callback)
+##	node-xlrd
+### node-xlrd.open(file, options, callback)
 open a workbook.
 * file : file path  
 * options :
