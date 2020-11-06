@@ -2,11 +2,11 @@ Welcome to the node-xlrd wiki!
 
 node.js's module to extract data from Microsoft Excel™ File(.xls)
 
-## Features
+# Features
 *  porting [python module xlrd](http://www.python-excel.org/) to javascript
 *  pure javascript on node.js
 
-## Status
+# Status
 *  supported file format : Excel 2 ~ 2003 File(.xls), not .xlsx file
 *  only cell data without a formula, format, hyperlink.
 *  new features and enhancements in node-xlrd version 1
@@ -14,13 +14,13 @@ node.js's module to extract data from Microsoft Excel™ File(.xls)
     * minimizing memory usage
     * large file support
 
-## Supported node.js versions
+# Supported node.js versions
 *  from v0.10 to v6 : no supported
 *  from v7 to v15 : supported
 *  future versions : maybe
 
-## Usage
-### Event Mode : False
+# Usage
+## Event Mode : False
 ```js
 var xl = require('node-xlrd');
 
@@ -62,7 +62,7 @@ xl.open('./test.xls', function (err, bk) {
 });
 ```
 
-### Event Mode : True, [source file](examples/showBasicEvent.js)
+## Event Mode : True, [source file](examples/showBasicEvent.js)
 ```js
 var xl = require('../lib/node-xlrd');
 
@@ -93,5 +93,5 @@ bk.on('done', function () {
   });
 });
 ```
-## License
+# License
 BSD
