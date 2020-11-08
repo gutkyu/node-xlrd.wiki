@@ -143,6 +143,6 @@ return :  a slice of the types of the cells in the given row.
 #### sheet.row.getRaws( rowIndex, startColIndex, endColIndex )
 return :  a slice of the values of the cells in the given row.
 
-#### sheet.col.count
+#### sheet.column.count
 Nominal number of columns in sheet. It is 1 + the maximum column index found, ignoring trailing empty cells. 
 	
